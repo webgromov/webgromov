@@ -3,19 +3,15 @@
 </a>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/open_to-relocation_&_remote-2ea44f?style=flat-square" alt="Open to relocation and remote">
-  <img src="https://img.shields.io/badge/stack-React_·_Next.js_·_TypeScript_·_Node.js-ffa770?style=flat-square" alt="Core stack">
-  <img src="https://img.shields.io/badge/English-C1-555?style=flat-square" alt="English C1">
-</p>
-
-<p align="center">
-  <a href="https://gromov.live/blog?utm_source=github&utm_medium=profile"><img src="https://img.shields.io/badge/Read_the_blog-gromov.live-000000?style=for-the-badge&labelColor=ffa770" alt="Read the blog"></a>
-  <a href="https://gromov.live/?utm_source=github&utm_medium=profile#subscribe"><img src="https://img.shields.io/badge/Weekly_drop-subscribe-000000?style=for-the-badge&labelColor=ffa770" alt="Subscribe to the weekly drop"></a>
+  <a href="https://gromov.live/blog?utm_source=github&utm_medium=profile"><img src="assets/btn-blog.svg" height="40" alt="Read the blog on gromov.live"></a>
+  &nbsp;
+  <a href="https://gromov.live/?utm_source=github&utm_medium=profile#subscribe"><img src="assets/btn-subscribe.svg" height="40" alt="Get the weekly drop"></a>
 </p>
 
 ## 👋 About me
 
 - I'm Alex Gromov. My legal name is **Aleksandr Malai**, so you'll see it on my CV and contracts.
+- Based in Tbilisi (GMT+4), open to remote and relocation. English C1.
 - 8 years of commercial experience. I've led and mentored teams of up to **18 engineers**.
 - I own features end-to-end: requirements with product and design, shipping, then monitoring and iterating in production.
 - React, Next.js and TypeScript on the front. Node.js/NestJS, REST/GraphQL and PostgreSQL behind it, on AWS with Terraform and CI/CD.
