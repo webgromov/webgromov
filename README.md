@@ -36,9 +36,8 @@ Earlier: Visma (Spiris) and Valtech.
 ## 🧰 Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,vite,jest,swift&perline=7" alt="Frontend"><br>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,py,graphql,postgres,redis,prisma&perline=7" alt="Backend"><br>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,terraform,githubactions,gitlab&perline=7" alt="Cloud and delivery">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,vite,jest,swift,nodejs,nestjs,py,graphql&perline=11" alt="Frontend and backend"><br>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,prisma,aws,gcp,docker,kubernetes,terraform,githubactions,gitlab&perline=10" alt="Data, cloud and delivery">
 </p>
 
 <p align="center"><b>AI engineering:</b> AI agents · LLM tool use and structured output · RAG · agent evals · MCP servers · Claude Code · Cursor</p>
