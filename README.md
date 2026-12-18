@@ -2,12 +2,6 @@
   <img src="assets/cover.gif" width="100%" alt="Alex Gromov (Aleksandr Malai) - Senior Fullstack Engineer (AI) & Team Lead">
 </a>
 
-<p align="center">
-  <a href="https://gromov.live/blog?utm_source=github&utm_medium=profile"><img src="assets/btn-blog.svg" height="40" alt="Read the blog on gromov.live"></a>
-  &nbsp;
-  <a href="https://gromov.live/?utm_source=github&utm_medium=profile#subscribe"><img src="assets/btn-subscribe.svg" height="40" alt="Get the weekly drop"></a>
-</p>
-
 ## 👋 About me
 
 - I'm Alex Gromov. My legal name is **Aleksandr Malai**, so you'll see it on my CV and contracts.
