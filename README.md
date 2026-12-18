@@ -1,5 +1,5 @@
 <a href="https://gromov.live/?utm_source=github&utm_medium=profile">
-  <img src="assets/header.svg" width="100%" alt="Alex Gromov - Senior Fullstack Engineer (AI) & Team Lead">
+  <img src="assets/cover.gif" width="100%" alt="Alex Gromov (Aleksandr Malai) - Senior Fullstack Engineer (AI) & Team Lead">
 </a>
 
 <p align="center">
