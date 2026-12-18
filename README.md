@@ -13,7 +13,7 @@
   <a href="https://gromov.live/?utm_source=github&utm_medium=profile#subscribe"><img src="https://img.shields.io/badge/Weekly_drop-subscribe-000000?style=for-the-badge&labelColor=ffa770" alt="Subscribe to the weekly drop"></a>
 </p>
 
-### `$ cat about.md`
+## 👋 About me
 
 - I'm Alex Gromov. My legal name is **Aleksandr Malai**, so you'll see it on my CV and contracts.
 - 8 years of commercial experience. I've led and mentored teams of up to **18 engineers**.
@@ -22,7 +22,7 @@
 - Claude Code and Cursor are daily tools. I build AI agents, MCP servers and skills that take repetitive work off the team.
 - Every week I write at [gromov.live](https://gromov.live/?utm_source=github&utm_medium=profile) about AI tooling, UI architecture and building in public.
 
-### `$ ls ~/projects`
+## 🚀 What I'm building
 
 | | Project | What it is | Stack |
 |:-:|---|---|---|
@@ -32,7 +32,7 @@
 | 📰 | **[@PostSummaryBot](https://t.me/PostSummaryBot)** | Telegram bot that reads your channels, runs posts through an LLM and sends a digest on schedule. Plus a Telegram Mini App to read it on the web | Python, aiogram, LLM APIs |
 | 🎅 | **[@holiday_voice_bot](https://t.me/holiday_voice_bot)** | AI voice greetings in Telegram | Python, aiogram, TTS |
 
-### `$ git log --career`
+## 💼 Experience
 
 | Company | Role | Highlight |
 |---|---|---|
@@ -43,7 +43,7 @@
 
 Earlier: Visma (Spiris) and Valtech.
 
-### `$ cat stack.txt`
+## 🧰 Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,vite,jest,swift&perline=7" alt="Frontend"><br>
@@ -53,7 +53,7 @@ Earlier: Visma (Spiris) and Valtech.
 
 <p align="center"><b>AI engineering:</b> AI agents · LLM tool use and structured output · RAG · agent evals · MCP servers · Claude Code · Cursor</p>
 
-### `$ tail -5 gromov.live/blog`
+## ✍️ Latest from the blog
 
 <!-- BLOG:START -->
 | Post | Date |
